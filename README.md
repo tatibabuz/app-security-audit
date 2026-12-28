@@ -22,3 +22,7 @@ Then ask Claude Code: *"Check this app for security problems."*
 ## Limits
 
 This is a structured review, not a penetration test, and it does not guarantee that an app is secure. Have an independent tester check anything that matters. Do not use it on systems you are not authorized to test.
+
+## License
+
+[MIT](LICENSE)
